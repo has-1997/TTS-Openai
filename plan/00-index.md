@@ -95,7 +95,7 @@ Implements core OpenAI API integration with retry logic, error handling, and pro
 
 ---
 
-### [06 - CLI Interface & Orchestration](06-cli-interface-orchestration.md)
+### [06 - CLI Interface & Orchestration](06-cli-interface-orchestration.md) ✅ **COMPLETE**
 **Estimated Time:** 4-5 hours
 
 Implements Typer-based CLI that orchestrates all components: argument parsing, validation, TTS generation, file output, and exit codes.
@@ -108,10 +108,11 @@ Implements Typer-based CLI that orchestrates all components: argument parsing, v
 - Default behavior matching n8n exactly
 - Exit code management (0, 2, 3, 4)
 - File output handling
+- --verbose, --debug, --version flags
 
 ---
 
-### [07 - Testing & Validation](07-testing-validation.md)
+### [07 - Testing & Validation](07-testing-validation.md) ✅ **COMPLETE**
 **Estimated Time:** 4-6 hours
 
 Comprehensive testing, edge case validation, PRD parity verification, and documentation completion.
@@ -123,6 +124,7 @@ Comprehensive testing, edge case validation, PRD parity verification, and docume
 - PRD parity validation tests
 - Documentation updates
 - Code quality verification
+- **70 tests passing** covering all functionality
 
 ---
 
