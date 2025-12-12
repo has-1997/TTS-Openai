@@ -79,7 +79,7 @@ Sets up structured logging for request tracking, performance monitoring, and err
 
 ---
 
-### [05 - OpenAI TTS Service Layer](05-openai-tts-service.md)
+### [05 - OpenAI TTS Service Layer](05-openai-tts-service.md) ✅ **COMPLETE**
 **Estimated Time:** 4-5 hours
 
 Implements core OpenAI API integration with retry logic, error handling, and proper error categorization per PRD requirements.
@@ -89,8 +89,9 @@ Implements core OpenAI API integration with retry logic, error handling, and pro
 **Key Deliverables:**
 - `app/tts_cli/tts.py` with `generate_speech_bytes()` function
 - OpenAI client integration
-- Retry logic with exponential backoff
+- Retry logic with exponential backoff (via client's built-in retries)
 - Error handling (400, 401/403, 429, 5xx, timeouts)
+- Response validation and performance tracking
 
 ---
 

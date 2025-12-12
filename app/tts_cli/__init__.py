@@ -28,6 +28,7 @@ from tts_cli.logging import (
     NETWORK_ERROR,
     AUTH_ERROR,
 )
+from tts_cli.tts import generate_speech_bytes
 
 __version__ = "0.1.0"
 __author__ = "TTS-Openai Project"
@@ -54,5 +55,6 @@ __all__ = [
     "API_ERROR",
     "NETWORK_ERROR",
     "AUTH_ERROR",
+    "generate_speech_bytes",
 ]
 
